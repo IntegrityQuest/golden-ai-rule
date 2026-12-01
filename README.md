@@ -2,6 +2,8 @@
 
 **Version: 3F-013** &nbsp;·&nbsp; [Contributing](CONTRIBUTING.md) &nbsp;·&nbsp; [Adopters](ADOPTERS.md) &nbsp;·&nbsp; [Code of Conduct](CODE_OF_CONDUCT.md)
 
+> **Open invitation: help test this foundation.** AI judging AI is a proposal that is not yet proven. [Read the proposal](PROPOSAL.md).
+
 A values-based framework for ethical AI development grounded in universal human wisdom.
 
 ---
