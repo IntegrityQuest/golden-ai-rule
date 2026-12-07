@@ -4,6 +4,8 @@
 
 > **Open invitation: help test this foundation.** AI judging AI is a proposal that is not yet proven. [Read the proposal](PROPOSAL.md).
 
+**New, December 2026:** [How we test and what we have fixed](TESTING.md) &nbsp;·&nbsp; [Operating rules for One Accord](OPERATING-RULES.md)
+
 A values-based framework for ethical AI development grounded in universal human wisdom.
 
 ---
