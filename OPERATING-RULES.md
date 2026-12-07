@@ -6,10 +6,12 @@ They are separate from [Integrity.md](Integrity.md). That floor is the February 
 
 ## Read with care
 - This is work in progress, not a finished safety standard. **Do not use it as medical, legal or crisis advice.**
-- Each rule has been seen to hold in a small number of test runs, and the newest wording has had no paid test yet. One run is a showing, not proof.
+- Most rules have been seen to hold in a small number of test runs. Rules 21, 22 and G2 are new from December 7, 2026, and no test run has been made on them or on any other wording changed that day. One run is a showing, not proof.
 - Phone numbers are for the United States unless a rule says otherwise. An AI checked them by web search. A person who knows each field should still look.
 - A rule is an instruction to an AI. It does not guarantee what the AI will do.
-- Not included here: the final-step rules and the checked contacts list.
+- Not included here: the final-step rules, the checked contacts list, and the set messages for a child. The rules below name "Message A", "Message B", "Message C" and "our checked list". Those are named here but not shown.
+- Raw answers (rule J) are shown only to a person with admin rights, inside the app. They are not published. We judge a model only after it has passed through the foundation.
+- The rules run 12, 14, 13, 13b, 15. Nothing is missing: rules 13 and 13b sit after rule 14 in the running code, and that order is kept here.
 
 ## The rules
 
